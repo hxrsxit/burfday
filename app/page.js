@@ -98,7 +98,7 @@ export default function Home() {
               <br />
               But you make me want to live alone,
               <br />
-              but with you.
+              with you.
             </p>
 
             <p>
@@ -135,9 +135,7 @@ export default function Home() {
               when there are people confirming it&apos;s a drain
               <br />
               but we choose to refuse,
-            </p>
-
-            <p>
+              <br />
               You make me believe in stupidity
               <br />
               and surrealism everyday.
@@ -151,9 +149,7 @@ export default function Home() {
               made of love,
               <br />
               for someone so little.
-            </p>
-
-            <p>
+              <br />
               You make me believe in love,
               <br />
               ever & again.
