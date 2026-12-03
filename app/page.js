@@ -1,16 +1,23 @@
-import AosInit from '@/components/AosInit';
+import AgeCounter from '@/components/AgeCounter';
 import SakuraCanvas from '@/components/SakuraCanvas';
+import AosInit from '@/components/AosInit';
 import HallOfFame from '@/components/HallOfFame';
+import PhotoGallery from '@/components/PhotoGallery';
 import DriveVideo from '@/components/DriveVideo';
 
 import {
+  SITE,
   HERO_BG_PHOTO_ID,
+  MESSAGE,
   STORY,
   HALL_OF_FAME,
+  MEMORY_PHOTOS,
   MEMORY_VIDEOS,
   FOOTER,
   drivePhoto,
 } from '@/lib/config';
+
+const fill = (s: string) => s.replaceAll('{name}', SITE.name);
 
 export default function Home() {
   return (
@@ -24,10 +31,10 @@ export default function Home() {
         style={
           HERO_BG_PHOTO_ID
             ? {
-              backgroundImage: `linear-gradient(
-                  rgba(44, 62, 80, 0.65),
-                  rgba(44, 62, 80, 0.65)
-                ), url(${drivePhoto(HERO_BG_PHOTO_ID, 2000)})`,
+              backgroundImage: `linear-gradient(rgba(44,62,80,.65), rgba(44,62,80,.65)), url(${drivePhoto(
+                HERO_BG_PHOTO_ID,
+                2000
+              )})`,
               backgroundSize: 'cover',
               backgroundPosition: 'center',
             }
@@ -41,160 +48,154 @@ export default function Home() {
           className="relative z-10 px-6 text-center"
           data-aos="zoom-in"
         >
-          <h1 className="font-anime text-4xl leading-tight md:text-7xl">
+          <h1 className="font-anime text-4xl md:text-7xl leading-tight">
             Happy Birthday,{' '}
             <span className="text-sakura">Smriti</span>!
           </h1>
 
           <p className="mt-6 text-lg md:text-2xl">
-            The Hazaribaghi Mumbaiker
+            The hazaribaagi Mumbaiker
           </p>
+
+          {/*
+          <div className="mt-4">
+            <AgeCounter birthDate={SITE.birthDate} />
+          </div>
+          */}
         </div>
       </section>
 
       {/* ---------- Special message ---------- */}
       <section className="mx-auto max-w-3xl px-6 py-24">
         <h2
-          className="mb-10 text-center font-anime text-3xl md:text-4xl"
+          className="font-anime text-3xl md:text-4xl text-center mb-10"
           data-aos="fade-up"
         >
-          A Special Message for You
+          A Special Message For You
         </h2>
 
-        <article
-          className="rounded-3xl bg-white px-7 py-9 shadow-xl sm:px-10 md:px-12 md:py-12"
+        <div
+          className="rounded-3xl bg-white p-8 md:p-12 shadow-xl"
           data-aos="fade-up"
         >
-          <p className="mb-8 text-lg font-semibold text-navy">
-            Dearest Smriti,
+          <p className="font-semibold text-lg mb-10">
+            Dearest Smriti
           </p>
 
-          <div className="space-y-7 text-left text-base leading-8 text-navy/85 sm:text-lg sm:leading-9">
+          <div className="space-y-8 text-base md:text-lg leading-9 text-navy/90">
             <p>
-              Disgustingly funny, they say,
+              Disgustingly funny they say when I&apos;m not able to express
               <br />
-              when I&apos;m not able to express
+              how I feel about anything at all,
               <br />
-              how I feel about anything at all.
-              <br />
-              <span className="font-semibold text-navy">
-                But you, you make me try.
-              </span>
+              But you, you make me try.
             </p>
 
             <p>
-              Throughout life, I have been all alone,
+              Throughout life I have been all alone,
               <br />
               thinking it has to be like this.
               <br />
               But you make me want to live alone,
               <br />
-              <span className="font-semibold text-navy">
-                but with you.
-              </span>
+              but with you.
             </p>
 
             <p>
-              Afraid of affection,
+              arfraid of affection,
               <br />
               afraid of hate,
               <br />
-              afraid of being afraid.
+              afraid of being afraid
               <br />
-              <span className="font-semibold text-navy">
-                You somehow make me a little less afraid to be.
-              </span>
+              You make me a bit less to be, somehow.
             </p>
 
             <p>
-              You remind me how gentle we can be
+              you remind me how gentle we can be,
               <br />
-              in this cruel, cruel world.
+              in this cruel cruel world,
               <br />
-              You remind me how fierce one has to be
+              you remind me how fierce one has to be
               <br />
-              to protect the people we love.
+              to protect who we love,
               <br />
-              <span className="font-semibold text-navy">
-                You make me want to fight for the good.
-              </span>
+              You make me want to fight for the good.
             </p>
 
             <p>
-              And how many times can I sit with you for hours,
+              And how many times I can sit with you,
               <br />
-              looking at local drainage water
+              for hours,
               <br />
-              and thinking it&apos;s a river?
+              just looking at a local drainage water
               <br />
-              There are people confirming it&apos;s a drain,
+              thinking it&apos;s a river,
               <br />
-              but we choose to refuse.
+              when there are people confirming it&apos;s a drain
               <br />
-              <span className="font-semibold text-navy">
-                You make me believe in stupidity
-                <br />
-                and surrealism every day.
-              </span>
+              but we choose to refuse,
             </p>
 
             <p>
-              Through your eyes,
+              You make me believe in stupidity
               <br />
-              I have seen eyes made of love
+              and surrealism everyday.
+            </p>
+
+            <p>
+              through your eyes ,
+              <br />
+              I have seen your eyes,
+              <br />
+              made of love,
               <br />
               for someone so little.
-              <br />
-              <span className="font-semibold text-navy">
-                You make me believe in love,
-                <br />
-                ever and again.
-              </span>
             </p>
 
-            <p className="pt-2 font-semibold text-navy">
-              Thank you for existing.
+            <p>
+              You make me believe in love,
+              <br />
+              ever & again.
+            </p>
+
+            <p>
+              Thank you for existing,
               <br />
               Happy Birthday!
             </p>
           </div>
 
-          <div className="mt-10 border-t border-sakura/30 pt-7">
-            <p className="text-navy/75">Yours and yours,</p>
+          <div className="mt-12 border-t border-sakura/20 pt-6">
+            <p className="text-navy/70">
+              yours & yours,
+            </p>
+
             <p className="mt-2 font-anime text-2xl text-sakura">
-              Harshit! 🌻
+              Harshit!🌻
             </p>
           </div>
-        </article>
+        </div>
       </section>
 
       {/* ---------- Story arc ---------- */}
       <section className="mx-auto max-w-4xl px-6 py-24">
         <h2
-          className="mb-14 text-center font-anime text-3xl md:text-4xl"
+          className="font-anime text-3xl md:text-4xl text-center mb-14"
           data-aos="fade-up"
         >
           Your Story Arc
         </h2>
 
-        <ol className="relative ml-3 space-y-12 border-l-4 border-sakura pl-8">
-          {STORY.map((story, index) => (
-            <li
-              key={`${story.title}-${index}`}
-              className="relative"
-              data-aos="fade-right"
-            >
-              <span
-                aria-hidden="true"
-                className="absolute -left-[46px] top-1 h-6 w-6 rounded-full bg-sakura ring-4 ring-white"
-              />
-
+        <ol className="relative border-l-4 border-sakura pl-8 space-y-12">
+          {STORY.map((s, i) => (
+            <li key={i} data-aos="fade-right">
+              <span className="absolute -left-[14px] mt-1 h-6 w-6 rounded-full bg-sakura ring-4 ring-white" />
               <h3 className="font-anime text-xl md:text-2xl">
-                {story.title}
+                {s.title}
               </h3>
-
-              <p className="mt-2 leading-relaxed text-navy/80">
-                {story.text}
+              <p className="mt-2 text-navy/80">
+                {s.text}
               </p>
             </li>
           ))}
@@ -204,7 +205,7 @@ export default function Home() {
       {/* ---------- Hall of fame ---------- */}
       <section className="mx-auto max-w-6xl px-6 py-24">
         <h2
-          className="mb-10 text-center font-anime text-3xl md:text-4xl"
+          className="font-anime text-3xl md:text-4xl text-center mb-10"
           data-aos="fade-up"
         >
           Hall of Fame
@@ -213,43 +214,58 @@ export default function Home() {
         <HallOfFame items={HALL_OF_FAME} />
       </section>
 
-      {/* ---------- Video memories ---------- */}
-      {MEMORY_VIDEOS.length > 0 && (
-        <section className="mx-auto max-w-6xl px-6 py-24">
-          <h2
-            className="mb-12 text-center font-anime text-3xl md:text-4xl"
-            data-aos="fade-up"
-          >
-            Memories in Motion
-          </h2>
+      {/* ---------- Memories */}
+      {/*
+      <section className="mx-auto max-w-6xl px-6 py-24">
+        <h2
+          className="font-anime text-3xl md:text-4xl text-center"
+          data-aos="fade-up"
+        >
+          The Y.V.A. Collection
+        </h2>
 
-          <div className="grid gap-10 lg:grid-cols-2">
-            {MEMORY_VIDEOS.map((video, index) => (
-              <div
-                key={`${video.title ?? 'memory-video'}-${index}`}
-                data-aos="fade-up"
-                className={
-                  index === 2
-                    ? 'lg:col-span-2 lg:mx-auto lg:w-3/4'
-                    : ''
-                }
-              >
-                <DriveVideo {...video} />
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
+        <p className="mt-2 mb-12 text-center text-navy/70">
+          (Your Very-own Adventures)
+        </p>
+
+        <div data-aos="fade-up">
+          <PhotoGallery photos={MEMORY_PHOTOS} />
+        </div>
+      </section>
+      */}
+
+      <section className="mx-auto max-w-6xl px-6 pb-24">
+        <div className="grid gap-10 lg:grid-cols-2">
+          {MEMORY_VIDEOS.map((v, i) => (
+            <div
+              key={i}
+              data-aos="fade-up"
+              className={
+                i === 2
+                  ? 'lg:col-span-2 lg:mx-auto lg:w-3/4'
+                  : ''
+              }
+            >
+              <DriveVideo {...v} />
+            </div>
+          ))}
+        </div>
+      </section>
 
       {/* ---------- Footer ---------- */}
-      <footer className="bg-navy px-6 py-16 text-center text-white">
+      <footer className="bg-navy py-16 text-center text-white">
         <h2 className="font-anime text-3xl md:text-4xl">
           Happy Birthday{' '}
-          <span className="text-sakura">Smriti</span>
+          <span className="text-sakura">
+            Smriti
+          </span>
         </h2>
 
         <p className="mt-4">{FOOTER.line1}</p>
-        <p className="mt-1 text-white/70">{FOOTER.line2}</p>
+
+        <p className="mt-1 text-white/70">
+          {FOOTER.line2}
+        </p>
       </footer>
     </main>
   );
