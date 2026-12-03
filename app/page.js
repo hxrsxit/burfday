@@ -208,7 +208,7 @@ export default function Home() {
           className="font-anime text-3xl md:text-4xl text-center mb-10"
           data-aos="fade-up"
         >
-          Hall of Fame
+          Goofy Ass pictures of you I adore the most
         </h2>
 
         <HallOfFame items={HALL_OF_FAME} />
