@@ -17,7 +17,7 @@ import {
   drivePhoto,
 } from '@/lib/config';
 
-const fill = (s: string) => s.replaceAll('{name}', SITE.name);
+const fill = (s) => s.replaceAll('{name}', SITE.name);
 
 export default function Home() {
   return (
