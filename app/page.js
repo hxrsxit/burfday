@@ -30,18 +30,18 @@ export default function Home() {
         style={
           HERO_BG_PHOTO_ID
             ? {
-                backgroundImage: `linear-gradient(rgba(44,62,80,.65), rgba(44,62,80,.65)), url(${drivePhoto(HERO_BG_PHOTO_ID, 2000)})`,
-                backgroundSize: 'cover',
-                backgroundPosition: 'center',
-              }
+              backgroundImage: `linear-gradient(rgba(44,62,80,.65), rgba(44,62,80,.65)), url(${drivePhoto(HERO_BG_PHOTO_ID, 2000)})`,
+              backgroundSize: 'cover',
+              backgroundPosition: 'center',
+            }
             : { backgroundImage: 'linear-gradient(135deg, #2c3e50 0%, #4a6fa5 60%, #ffb7c5 140%)' }
         }
       >
         <div className="relative z-10 px-6 text-center" data-aos="zoom-in">
           <h1 className="font-anime text-4xl md:text-7xl leading-tight">
-            Happy Birthday, <span className="text-sakura">{"Himanshi Ameta"}</span>!
+            Happy Birthday, <span className="text-sakura">{"Smriti"}</span>!
           </h1>
-          <p className="mt-6 text-lg md:text-2xl">The niche Udaipur explorer</p>
+          <p className="mt-6 text-lg md:text-2xl">The hazaribaagi Mumbaiker</p>
           {/* <div className="mt-4">
             <AgeCounter birthDate={SITE.birthDate} />
           </div> */}
@@ -54,17 +54,30 @@ export default function Home() {
           A Special Message For You
         </h2>
         <div className="rounded-3xl bg-white p-8 md:p-12 shadow-xl space-y-5 leading-relaxed" data-aos="fade-up">
-          <p className="font-semibold">Dearest Himanshi</p>
-          First of all, happy birthday! i hope you have a greate time ahead. or acche se maje karna. orrr mai kuch likhne ka try kar raha the par birthday ke baare mei nahi likha paaya uuuuuaaaaa uuuuuuuaaa😭😭😭 kuch to bhi likha hai shayad tujhe cringe lage its just my overthinking which i am gonna put here - 
-          chhata hai mere pass, vo bhi samney hai, baarish shuru ho chuki hai,
-          bhigne do mere baalon ko, bheegne do meri katthai rang ki kamiz ko 
-          shayad baarish rukne par duppatta jhatakte huye bunde mujhe tumhare sath kisi chalchitra mei bhej de.
+          <p className="font-semibold">Dearest Smriti</p>
+          Disgustingly funny they say when I'm not able to express how I feel about anything at all,
+          But you, you make me try.
 
-          aaughhh i am really surry babu for my behaviour😭😭😭.
+          Throughout life I have been all alone, thinking it has to be like this.
+          But you make me want to live alone, but with you.
+
+          arfraid of affection, afraid of hate, afraid of being afraid
+          You make me a bit less to be, somehow.
+
+          you remind me how gentle we can be, in this cruel cruel world, you remind me how fierce one has to be to protect who we love,
+          You make me want to fight for the good.
+
+          And how many times I can sit with you, for hours, just looking at a local drainage water thinking it's a river, when there are people confirming it's a drain but we choose to refuse,
+          You make me believe in stupidity and surrealism everyday.
+
+          through your eyes ,I have seen your eyes, made of love, for someone so little.
+          You make me believe in love, ever & again.
+
+          Thank you for existing, Happy Birthday!
           <p className="pt-2">
-            this is me,
+            yours & yours,
             <br />
-            <span className="font-anime text-sakura">narayan!🌻</span>
+            <span className="font-anime text-sakura">Harshit!🌻</span>
           </p>
         </div>
       </section>
@@ -107,20 +120,20 @@ export default function Home() {
         
       </section> */}
       <div className="mt-20 grid gap-10 lg:grid-cols-2">
-          {MEMORY_VIDEOS.map((v, i) => (
-            <div
-              key={i}
-              data-aos="fade-up"
-              className={i === 2 ? 'lg:col-span-2 lg:mx-auto lg:w-3/4' : ''}
-            >
-              <DriveVideo {...v} />
-            </div>
-          ))}
-        </div>
+        {MEMORY_VIDEOS.map((v, i) => (
+          <div
+            key={i}
+            data-aos="fade-up"
+            className={i === 2 ? 'lg:col-span-2 lg:mx-auto lg:w-3/4' : ''}
+          >
+            <DriveVideo {...v} />
+          </div>
+        ))}
+      </div>
       {/* ---------- Footer ---------- */}
       <footer className="bg-navy py-16 text-center text-white">
         <h2 className="font-anime text-3xl md:text-4xl">
-          Happy Birthday <span className="text-sakura">Himanshi</span>
+          Happy Birthday <span className="text-sakura">Smriti</span>
         </h2>
         <p className="mt-4">{FOOTER.line1}</p>
         <p className="mt-1 text-white/70">{FOOTER.line2}</p>
