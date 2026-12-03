@@ -184,7 +184,7 @@ export default function Home() {
           className="font-anime text-3xl md:text-4xl text-center mb-14"
           data-aos="fade-up"
         >
-          Your Story Arc
+          "Kuchh accha accha bolo to buwwu mere baare me"
         </h2>
 
         <ol className="relative border-l-4 border-sakura pl-8 space-y-12">
