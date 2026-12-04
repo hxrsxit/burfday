@@ -50,7 +50,7 @@ export default function Home() {
         >
           <h1 className="font-anime text-4xl md:text-7xl leading-tight">
             Happy Birthday,{' '}
-            <span className="text-sakura">Smriti</span>!
+            <span className="text-sakura">BUWWUUU</span>!
           </h1>
 
           <p className="mt-6 text-lg md:text-2xl">
@@ -204,7 +204,7 @@ export default function Home() {
           className="font-anime text-3xl md:text-4xl text-center mb-10"
           data-aos="fade-up"
         >
-          Goofy Ass pictures of you I adore the most
+          Goofy Ass pictures of yours I adore the most 🦧
         </h2>
 
         <HallOfFame items={HALL_OF_FAME} />
